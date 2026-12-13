@@ -109,7 +109,7 @@ pub fn snapshot_children(parent: &Element, t_seconds: f32) -> Vec<(String, Strin
 /// `<path>` element's `d` attribute per SVG 1.1 §19.2.14.
 ///
 /// Pass a closure that returns the source [`Element`] for a bare id
-/// (no leading `#`). [`crate::element::ParseContext::defs::elements`]
+/// (no leading `#`). `crate::element::ParseContext::defs::elements`
 /// is the natural source: it's the id-to-element table the rest of
 /// the decoder already populates during the pre-walk for `<use>` /
 /// `<linearGradient href>` etc.

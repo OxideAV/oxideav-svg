@@ -43,7 +43,7 @@ pub fn write(doc: &SvgDocument) -> Vec<u8> {
     write_with_extras(doc, &PreservedExtras::default())
 }
 
-/// [`write`] driven by [`EncodeOptions`]: plain XML, or a gzip
+/// [`fn@write`] driven by [`EncodeOptions`]: plain XML, or a gzip
 /// `.svgz` body when `opts.compress` is set.
 pub fn write_with(doc: &SvgDocument, opts: &EncodeOptions) -> Result<Vec<u8>> {
     if opts.compress {

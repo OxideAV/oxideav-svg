@@ -11,7 +11,7 @@
 //!
 //! Returns the parsed [`Rgba`] paired with whether the input was the
 //! literal `none` keyword. Gradient `url(#id)` references are handled
-//! separately by [`parse_paint_ref`].
+//! separately by `parse_paint_ref`.
 
 use crate::error::{Error, Result};
 use crate::model::Rgba;

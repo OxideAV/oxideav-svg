@@ -1,6 +1,6 @@
 //! SVG container — one whole `.svg` file becomes one `Packet` on
-//! stream `0`. Same one-shot shape as [`oxideav-bmp`] / static
-//! [`oxideav-png`]. The probe accepts either an XML-prologue with the
+//! stream `0`. Same one-shot shape as `oxideav-bmp` / static
+//! `oxideav-png`. The probe accepts either an XML-prologue with the
 //! `svg` root tag or an `.svg` / `.svgz` file extension.
 //!
 //! Round 3: `.svgz` (gzip-compressed SVG, RFC 1952 magic `1f 8b`) is

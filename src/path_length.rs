@@ -155,7 +155,7 @@ pub fn compute_path_length(path: &Path) -> f32 {
 ///   Per the spec, "A value of zero scaled infinitely must remain
 ///   zero" — we therefore preserve a dasharray that is **all zeros**
 ///   verbatim (still a no-op visually).
-/// * Otherwise multiply every entry of [`DashPattern::array`] and
+/// * Otherwise multiply every entry of [`DashPattern::array`](crate::model::DashPattern::array) and
 ///   `dash.offset` by `geometric_length / path_length`.
 ///
 /// If the resulting `Stroke` no longer has a dash (because we

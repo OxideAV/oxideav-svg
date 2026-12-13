@@ -710,7 +710,7 @@ pub enum TransferFunction {
     #[default]
     Identity,
     /// `type="table"` — piecewise-linear lookup table. `values`
-    /// supplies n samples in [0,1]; intermediate channel values
+    /// supplies n samples in `[0,1]`; intermediate channel values
     /// linearly interpolate between adjacent samples.
     Table { values: Vec<f32> },
     /// `type="discrete"` — step function. `values` supplies n bins;

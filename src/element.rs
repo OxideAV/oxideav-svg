@@ -3785,7 +3785,7 @@ fn gradient_def_common(el: &Element, kind: GradientKind) -> Result<GradientDef> 
 }
 
 /// Round 81 — flatten a typed [`GradientDef`] (via the template chain)
-/// into a legacy [`Paint`] so [`resolve_paint`] keeps working without a
+/// into a legacy [`Paint`] so `resolve_paint` keeps working without a
 /// renderer-side rewrite. `gradient_transform` is folded into the
 /// gradient's geometry (start / end points or center / focal) by
 /// applying the transform to the original coords. For
@@ -4348,7 +4348,7 @@ pub const MAX_RENDER_DEPTH: usize = 128;
 /// combinator selectors and structural pseudo-classes.
 ///
 /// Round 403 — thin depth-guarding wrapper around the recursive body
-/// ([`parse_element_to_node_ctx_inner`]). Every recursive descent — a
+/// (`parse_element_to_node_ctx_inner`). Every recursive descent — a
 /// nested `<g>`, an instantiated `<use>` target, a `<switch>` branch —
 /// re-enters through here, so incrementing the shared counter on the way
 /// in and decrementing on the way out bounds the total decode recursion

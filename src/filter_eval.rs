@@ -1256,7 +1256,7 @@ fn apply_transfer(func: &TransferFunction, c: f32) -> f32 {
 
 /// `<feComponentTransfer>` per Filter Effects §9.7 — per-channel
 /// remapping `R' = feFuncR(R)`, `G' = feFuncG(G)`, `B' = feFuncB(B)`,
-/// `A' = feFuncA(A)` for every pixel ([`apply_transfer`] supplies the
+/// `A' = feFuncA(A)` for every pixel (`apply_transfer` supplies the
 /// per-component map).
 ///
 /// §9.7 is explicit that "the calculations are performed on
@@ -1342,7 +1342,7 @@ pub fn evaluate_component_transfer_node(
 /// component-wise **maximum** of those samples for `dilate` and the
 /// component-wise **minimum** for `erode`.
 ///
-/// §9.17: "feMorphology operates on premultipied color values, [so] it
+/// §9.17: "feMorphology operates on premultipied color values, \[so\] it
 /// will always result in color values less than or equal to the alpha
 /// channel." [`FilterImage`] already stores premultiplied components,
 /// so the per-channel min/max runs directly on `data`; because each
@@ -1522,7 +1522,7 @@ fn convolve_edge_sample(c: isize, len: usize, mode: ConvolveEdgeMode) -> Option<
 /// kernel, or `1` when that sum is also zero) — an explicit
 /// `divisor="0"` is invalid and the spec mandates the default in its
 /// place. Out-of-image samples follow `edge_mode`
-/// ([`convolve_edge_sample`]); the result of every component is clamped
+/// (`convolve_edge_sample`); the result of every component is clamped
 /// to `[0, 1]`.
 ///
 /// Returns `src.clone()` unchanged when the kernel length does not match
@@ -2176,7 +2176,7 @@ impl Turbulence {
 /// For each output pixel `(x, y)` and each channel R/G/B/A (in that
 /// order — §9.21 fixes the channel order so the per-channel random
 /// streams are deterministic), the raw `turbFunctionResult` is the
-/// [`Turbulence::turbulence`] sum at the point `(tile_x + x, tile_y + y)`
+/// `Turbulence::turbulence` sum at the point `(tile_x + x, tile_y + y)`
 /// (the destination's filter-region coordinate). It is mapped to a
 /// non-premultiplied colour value per §9.21:
 ///
@@ -2562,8 +2562,8 @@ fn lighting_color_rgb(color: FloodColor, space: ColorInterpolationFilters) -> [f
 ///
 /// For each output pixel the §18 result is
 /// `D = kd · (N·L) · Lcolor`, alpha `= 1.0` (the diffuse map is opaque). The
-/// surface normal `N` comes from [`surface_normal`]; the light vector `L` and
-/// per-pixel colour scale come from [`light_geometry`] (the spot-light
+/// surface normal `N` comes from `surface_normal`; the light vector `L` and
+/// per-pixel colour scale come from `light_geometry` (the spot-light
 /// fall-off folds into the colour scale). `N·L` is clamped to `≥ 0` — a
 /// surface facing away from the light reflects nothing.
 ///

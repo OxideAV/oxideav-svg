@@ -1230,7 +1230,7 @@ pub struct DefsTables {
     /// `ParseContext::gradients` table is populated *after* the
     /// pre-walk by flattening every entry here through
     /// `resolve_gradient_chain` so the existing
-    /// [`crate::element::resolve_paint`] code path keeps working.
+    /// `crate::element::resolve_paint` code path keeps working.
     pub gradients: HashMap<String, GradientDef>,
     /// Round 95 — typed `<view>` definitions (SVG 2 §16.3.3) keyed by
     /// the view's `id`. Consumed by [`crate::resolve_fragment`] to map

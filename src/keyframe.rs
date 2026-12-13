@@ -98,8 +98,8 @@ pub enum TimingFunction {
 
 /// One control point in a CSS L2 `linear()` easing function.
 ///
-/// `input` ∈ [0,1] is the timeline position; `output` is the y-value
-/// emitted at that point (typically also in [0,1] but the spec allows
+/// `input` ∈ `[0,1]` is the timeline position; `output` is the y-value
+/// emitted at that point (typically also in `[0,1]` but the spec allows
 /// over- and undershoot).
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct LinearStop {
