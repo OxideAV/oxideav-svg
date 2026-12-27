@@ -33,7 +33,7 @@ text = ["dep:oxideav-scribe", "registry"]
 # image-library consumers use `default-features = false` to skip the
 # framework dependency tree entirely. `Node::SoftMask` + `MaskKind`
 # (used by the `<mask>` / `<clipPath>` bridge) need oxideav-core 0.1.15+.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 # Text layout shapes through `FaceChain::shape` /
 # `shape_with_features`, reads `Face::glyph_node` outlines and runs the
 # bidirectional algorithm from scribe's `bidi` module — all present in
